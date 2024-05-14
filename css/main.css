@@ -1,0 +1,303 @@
+body {
+  margin: 0;
+}
+header {
+  line-height: 25px;
+  background: black;
+  color: white;
+  padding: 20px;
+}
+
+h1,
+.tab-li {
+  display: inline-block;
+  list-style-type: none;
+}
+
+.tab-li a {
+  display: inline-block;
+  padding: 0 10px;
+  color: black;
+  text-decoration: none;
+}
+
+#tabs ul {
+  padding-left: 0;
+}
+
+#home,
+#tabs .tab1 {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+#about,
+#tabs .tab2 {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+#services,
+#tabs .tab3 {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+#contact,
+#tabs .tab4 {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
+
+.tab-li {
+  /* border: solid 1px; */
+  border-right: solid 2px;
+  border-bottom: solid 2px;
+  margin-top: 10px;
+}
+
+#tabs {
+  text-align: justify;
+}
+
+.fav {
+  margin-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+#main {
+  display: grid;
+  justify-items: center;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin: auto;
+  text-align: center;
+}
+
+#pc,
+#netw,
+#webdev {
+  text-align: center;
+}
+
+#datemodule {
+  float: right;
+  width: 160px;
+  margin: auto 20px;
+  padding-top: 18px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* Resume CSS */
+
+body {
+  background-color: lightgray;
+}
+h1 {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.card-header {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.career {
+  margin-left: 20px;
+}
+
+.col-md-8 > p {
+  font-weight: 600;
+}
+
+.col-md-4 {
+  font-style: italic;
+  display: grid;
+  flex-direction: row;
+  padding-right: 15px;
+}
+
+.col-md-8 {
+  text-align: justify;
+}
+
+.head-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-weight: 600;
+  padding: 15px;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.content > p {
+  margin: 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+}
+
+footer p {
+  margin-right: 20px;
+  color: white;
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+}
+
+.list {
+  display: flex;
+  flex-direction: row;
+}
+
+.card-body,
+.list {
+  justify-content: space-between;
+  gap: 15px;
+  text-align: start;
+}
+
+.list ul li {
+  list-style-type: none;
+  width: auto;
+}
+
+#contact-me {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-top: 50px;
+}
+
+button {
+  background-color: darkgrey !important;
+  border-color: darkgrey !important;
+  color: black !important;
+  font-weight: 600 !important;
+}
+
+button:hover {
+  background-color: palegreen !important;
+}
+
+.about {
+  height: 84vh;
+}
+
+.hobbies {
+  margin-top: 50px;
+  width: 600px;
+  margin: 50px auto;
+  border: 3px solid gray;
+  padding: 20px 45px 20px 20px;
+  background-color: white;
+}
+
+.about-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hobbies li {
+  list-style-type: none;
+  font-weight: 600;
+}
+
+.name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.col-md-4 a {
+  text-decoration: none;
+  color: black;
+}
+
+#res-link {
+  font-style: normal;
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+@media only screen and (max-width: 768px) {
+  .card-body,
+  .head-title {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  header .container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .fav {
+    margin: auto;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  #tabs ul {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .brand,
+  #main {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  #pc,
+  #netw,
+  #webdev {
+    border-bottom: 2px solid black;
+  }
+}
